@@ -43,3 +43,13 @@ next-env.d.ts
 node_modules/
 .next/
 
+# Backups locais
+/backups/
+# Arquivos locais e versões de segurança
+/auditoria-finderfy.txt
+/finderfy_contexto_atual.txt
+/src/components/dashboard-client.backup.tsx
+
+# Rotas de teste de provedores
+/src/app/api/tavily-test/
+/src/app/api/tavily-extract-test/
